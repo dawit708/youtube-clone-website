@@ -1,0 +1,84 @@
+/* Sidebar.css */
+
+.sidebar {
+  background-color: #0f0f0f; /* dark background, same as app */
+  color: white;
+  height: calc(100vh - 56px); /* adjust if you have a navbar */
+  position: sticky;
+  top: 56px;
+  overflow-y: auto;
+  transition: width 0.2s;
+}
+
+.sidebar.wide {
+  width: 240px;
+}
+
+.sidebar.slim {
+  width: 72px;
+}
+
+.sidebar-section {
+  padding: 12px 0;
+}
+
+.sidebar-item {
+  display: flex;
+  align-items: center;
+  padding: 8px 24px;
+  cursor: pointer;
+  text-decoration: none;
+  color: white; /* white text */
+  transition: background-color 0.2s;
+}
+
+.sidebar-item:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+.sidebar-item.active {
+  background-color: rgba(255, 255, 255, 0.2);
+}
+
+.icon-wrapper {
+  width: 24px;
+  height: 34px;
+  margin-right: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white; /* white icons */
+}
+
+.sidebar.slim .icon-wrapper {
+  margin-right: 0;
+}
+
+.label {
+  font-size: 20px; /* increased to 20px */
+  font-weight: 400;
+  line-height: 1.2;
+  color: white;
+}
+
+.sidebar.slim .label {
+  display: none;
+}
+
+.sidebar-divider {
+  border: none;
+  border-top: 1px solid #3f3f3f;
+  margin: 12px 0;
+}
+
+.section-title {
+  font-size: 16px;
+  font-weight: 500;
+  padding: 20px 44px;
+  margin: 0;
+  color: #aaa; /* light grey for section titles, you can change to white if desired */
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  line-height: 5px;
+}

@@ -1,0 +1,29 @@
+
+.category-bar {
+  display: flex;
+  gap: 12px;
+  padding: 12px 24px;
+  background-color: #0f0f0f;
+  overflow-x: auto;
+  white-space: nowrap;
+  position: sticky;
+  top: 56px; 
+  z-index: 10;
+}
+
+.category-bar::-webkit-scrollbar { display: none; } /* Hide scrollbar for clean look */
+
+.category-pill {
+  background-color: #272727;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.category-pill:hover { background-color: #3f3f3f; }
+.category-pill.active { background-color: white; color: black; }

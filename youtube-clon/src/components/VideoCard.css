@@ -1,0 +1,45 @@
+
+.video-card {
+  width: 100%;
+  cursor: pointer;
+}
+
+.thumbnail {
+  width: 100%;
+  aspect-ratio: 16/9;
+  border-radius: 12px; /* Professional rounded corners */
+  object-fit: cover;
+  background-color: #272727;
+}
+
+.video-info {
+  display: flex;
+  margin-top: 12px;
+  gap: 12px;
+}
+
+.channel-icon {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background-color: #3f3f3f;
+  flex-shrink: 0;
+}
+
+.video-title {
+ /* -webkit-line-clamp: 2; */
+  color: white;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.4;
+  margin-bottom: 4px;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  
+}
+
+.channel-name, .video-metadata {
+  color: #aaaaaa;
+  font-size: 14px;
+}
